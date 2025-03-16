@@ -125,5 +125,5 @@ To maintain compliance with **HIPAA, GDPR, and SOC 2**, we maintain:
 - **CI/CD Pipeline:** GitHub Actions  
 - **Infrastructure:** AWS EC2 (Auto Scaling, Load Balancers)  
 - **Security Scanning:** SonarQube, OWASP ZAP  
-- **Monitoring & Logging:** AWS CloudWatch, Datadog  
+- **Monitoring & Logging:** AWS CloudWatch
 - **Compliance Tracking:** Jira  

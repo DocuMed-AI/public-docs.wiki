@@ -1,7 +1,7 @@
 # Code Merge & Deployment Process for Production
 
 ## 📌 Purpose  
-This document outlines the **code merge and deployment workflow** for our **HIPAA-compliant SaaS platform** hosted on AWS EC2. It ensures **code quality, security, regulatory compliance, and stability**.
+This document outlines the **code merge and deployment workflow** for our **HIPAA-compliant web and mobile app** hosted on AWS EC2. It ensures **code quality, security, regulatory compliance, and stability**.
 
 ---
 

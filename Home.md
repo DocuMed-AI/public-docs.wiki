@@ -1,1 +1,1 @@
-Welcome to the public-docs wiki!
+Welcome to the DocuMed AI Public Documentation wiki!
